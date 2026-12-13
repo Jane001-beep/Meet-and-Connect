@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Meet & Connect — a welcoming community for making friends, sharing interests, and finding local group activities.">
+<title>Meet & Connect | Make Friends, Share Interests</title>
+<style>
+:root{--ink:#172033;--muted:#657087;--purple:#6654d9;--pink:#ef79a7;--paper:#fbfaff;--line:#ece9f5}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;background:#fff;border-bottom:1px solid var(--line)}
+.logo{font-weight:850;font-size:1.25rem;color:var(--purple)}nav a{color:var(--ink);text-decoration:none;margin-left:22px;font-weight:650;font-size:.94rem}
+.hero{padding:88px 7% 76px;background:linear-gradient(120deg,#f0edff,#fff0f5);text-align:center}
+.pill{display:inline-block;background:#fff;padding:7px 14px;border-radius:30px;color:var(--purple);font-weight:750;font-size:.82rem}
+h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.08;max-width:850px;margin:22px auto;color:#20203b;letter-spacing:-.04em}
+.hero p{max-width:650px;margin:0 auto 28px;color:var(--muted);font-size:1.12rem}
+.button{display:inline-block;background:var(--purple);color:white;text-decoration:none;padding:13px 22px;border-radius:12px;font-weight:750}
+section{padding:65px 7%}.section-title{text-align:center;font-size:2rem;margin:0 0 10px}.intro{text-align:center;color:var(--muted);max-width:650px;margin:0 auto 32px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:1050px;margin:auto}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 8px 28px #342b6410}
+.icon{font-size:1.8rem}.card h3{margin:10px 0 5px}.card p{color:var(--muted);margin:0}
+.safety{background:#f1efff}.safety-box{max-width:850px;margin:auto;background:white;padding:28px;border-radius:18px;border:1px solid var(--line)}
+.safety-box li{margin:8px 0}
+footer{padding:28px 7%;background:#20203b;color:#e8e5fa;text-align:center;font-size:.9rem}
+@media(max-width:620px){header{align-items:flex-start;gap:12px;flex-direction:column}nav a{margin:0 14px 0 0}.hero{padding:65px 6%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">💜 Meet &amp; Connect</div>
+  <nav aria-label="Main navigation"><a href="#about">About</a><a href="#activities">Activities</a><a href="#safety">Community Safety</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <span class="pill">A friendly community starts here</span>
+    <h1>Good conversations. Shared interests. New friendships.</h1>
+    <p>Meet &amp; Connect is a welcoming space to discover group activities, share your interests, and build positive friendships—at your own pace.</p>
+    <a class="button" href="#activities">Explore the community</a>
+  </section>
+  <section id="about">
+    <h2 class="section-title">A place to feel included</h2>
+    <p class="intro">Whether you enjoy music, games, sports, books, or creative projects, there are plenty of ways to find people who enjoy the same things.</p>
+    <div class="cards">
+      <article class="card"><div class="icon">🌱</div><h3>Make friends</h3><p>Start with shared interests and friendly group conversations.</p></article>
+      <article class="card"><div class="icon">🎨</div><h3>Share interests</h3><p>Discover hobbies, ideas, and activities with your community.</p></article>
+      <article class="card"><div class="icon">📅</div><h3>Group activities</h3><p>Find supervised, public group events and community activities.</p></article>
+    </div>
+  </section>
+  <section id="activities" style="padding-top:10px">
+    <h2 class="section-title">Find your kind of fun</h2>
+    <p class="intro">Start a club or suggest a group activity. Keep meetups public, group-based, and appropriately supervised.</p>
+    <div class="cards">
+      <article class="card"><div class="icon">🎮</div><h3>Game &amp; quiz club</h3><p>Team games, trivia, and friendly challenges.</p></article>
+      <article class="card"><div class="icon">⚽</div><h3>Sports &amp; outdoors</h3><p>Community sports and organised outdoor activities.</p></article>
+      <article class="card"><div class="icon">🎵</div><h3>Music &amp; creativity</h3><p>Share playlists, art, writing, and creative projects.</p></article>
+    </div>
+  </section>
+  <section class="safety" id="safety">
+    <div class="safety-box">
+      <h2 style="margin-top:0">Safety comes first</h2>
+      <ul>
+        <li>Do not post your home address, school, phone number, or live location.</li>
+        <li>Keep conversations in moderated community spaces; report unwanted contact.</li>
+        <li>Never send money, passwords, or private documents to people you meet online.</li>
+        <li>Any in-person activity should be public, group-based, and arranged with a trusted adult.</li>
+        <li>This starter page has no accounts, private messaging, or profile directory.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Meet &amp; Connect · Built for positive, respectful community connections.</footer>
+</body>
+</html>
